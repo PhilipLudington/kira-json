@@ -1,14 +1,4 @@
-## Kira Development
-
-This project uses the Kira-Toolkit framework (v0.1.0) for Kira development standards.
-
-See `kira-toolkit/KIRATOOLKIT.md` for coding guidelines and available commands.
-
-See `kira-toolkit/STANDARDS.md` for full language standards and module system documentation.
-
-### Key Syntax Requirements
-- **Explicit types**: `let x: i32 = 42`
-- **Explicit return**: `return value` (not implicit last expression)
-- **Pure by default**: Use `effect fn` for IO operations
-- **Pattern matching**: All matches must be exhaustive
-- **Closures with full types**: `fn(x: i32) -> i32 { return x * 2 }`
+- Kira is its own language, so don't guess the syntax: see [quickref.md](https://github.com/PhilipLudington/Kira/blob/main/docs/quickref.md) and [stdlib.md](https://github.com/PhilipLudington/Kira/blob/main/docs/stdlib.md).
+- `kira` must be on PATH. Build it from the [Kira repo](https://github.com/PhilipLudington/Kira) (`zig-out/bin/Kira`).
+- Tests are programs: `kira run tests/test_json.ki`. `kira test` finds nothing in them.
+- `tests/test_json_testsuite.ki` needs `git submodule update --init`.
